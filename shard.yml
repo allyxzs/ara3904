@@ -1,0 +1,10 @@
+name: ara3904
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Budget Field Guide — interactive guide to monthly budget with worked examples, common traps and frequently asked questions (ARA 3904, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3904:
+    main: src/main.cr
