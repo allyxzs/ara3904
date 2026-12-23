@@ -1,0 +1,33 @@
+{
+ "n": 3904,
+ "name": "Budget Field Guide",
+ "function": "interactive guide to monthly budget with worked examples, common traps and frequently asked questions",
+ "palette": "#4ade80",
+ "layout": "rail",
+ "port": 39040,
+ "defaults": [
+  1000.0,
+  0.5,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1061.68,
+  61.68,
+  120.0,
+  1060.0
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"12\" y=\"28\" width=\"96\" height=\"64\" rx=\"10\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"8\"/><path d=\"M12 48 H108\" stroke=\"#4ade80\" stroke-width=\"10\"/><path d=\"M24 76 H52\" stroke=\"#4ade80\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
